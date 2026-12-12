@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Xenite Legacy</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>True</UseWPF>
+    <TargetFramework>net9.0-windows7.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="Ht9rd6CK7fGcWuFdN0.11w15Tf85MwVrjQZ0L" />
+    <None Remove="xo2WIuSG3NDMvi8Xwf.F6tikbysbghlwA9E1v" />
+    <None Remove="nQTwUSVgsyhb0ybZGb.2WMlqfabXBvKS6XIVe" />
+    <None Remove="eGggNVZmGTx3OhRy0M.dLlNKggLqCfQKabD8B" />
+    <None Remove="AbuTKT2tke8GKJCEoU.sQMIXBbS0hjrF5u81X" />
+    <None Remove="yDRvtJwvtHJBKRbLfR.7W67rADrvvaCG62V1c" />
+    <EmbeddedResource Include="Ht9rd6CK7fGcWuFdN0.11w15Tf85MwVrjQZ0L" LogicalName="Ht9rd6CK7fGcWuFdN0.11w15Tf85MwVrjQZ0L" />
+    <EmbeddedResource Include="xo2WIuSG3NDMvi8Xwf.F6tikbysbghlwA9E1v" LogicalName="xo2WIuSG3NDMvi8Xwf.F6tikbysbghlwA9E1v" />
+    <EmbeddedResource Include="nQTwUSVgsyhb0ybZGb.2WMlqfabXBvKS6XIVe" LogicalName="nQTwUSVgsyhb0ybZGb.2WMlqfabXBvKS6XIVe" />
+    <EmbeddedResource Include="eGggNVZmGTx3OhRy0M.dLlNKggLqCfQKabD8B" LogicalName="eGggNVZmGTx3OhRy0M.dLlNKggLqCfQKabD8B" />
+    <EmbeddedResource Include="AbuTKT2tke8GKJCEoU.sQMIXBbS0hjrF5u81X" LogicalName="AbuTKT2tke8GKJCEoU.sQMIXBbS0hjrF5u81X" />
+    <EmbeddedResource Include="yDRvtJwvtHJBKRbLfR.7W67rADrvvaCG62V1c" LogicalName="yDRvtJwvtHJBKRbLfR.7W67rADrvvaCG62V1c" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json" />
+    <Reference Include="Titanium.Web.Proxy" />
+  </ItemGroup>
+</Project>
